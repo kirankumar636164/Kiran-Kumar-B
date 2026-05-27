@@ -11,6 +11,7 @@ https://readme-typing-svg.demolab.com?utm_source=chatgpt.com
     />
   </a>
 </p>
+
 ## 🚀 Tech Stack
 
 ![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -22,3 +23,79 @@ https://readme-typing-svg.demolab.com?utm_source=chatgpt.com
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img 
+    src="https://github-readme-stats.vercel.app/api?username=kirankumar636164&show_icons=true&theme=tokyonight" 
+    height="180em"
+  />
+  
+  <img 
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirankumar636164&layout=compact&theme=tokyonight" 
+    height="180em"
+  />
+</p>
+
+## 🐍 Contribution Graph
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kirankumar636164/kirankumar636164/output/github-contribution-grid-snake.svg" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kirankumar636164&label=Profile%20Views&color=0e75b6&style=flat" />
+</p>
+
+# 🚀 Featured Projects
+
+## 🔹 Full Stack Authentication System
+
+Secure authentication system with JWT, password hashing, protected routes, and backend validation.
+
+### Tech Used
+React • Node.js • Express • MongoDB • JWT
+
+🔗 Live Demo: YOUR_LINK  
+📂 Repository: YOUR_REPO_LINK
+
+---
+
+## 🔹 Recipe Explorer App
+
+Responsive recipe discovery app with API integration and dynamic search functionality.
+
+### Tech Used
+React • REST API • TailwindCSS
+
+🔗 Live Demo: YOUR_LINK  
+📂 Repository: YOUR_REPO_LINK
+
+## 📫 Connect With Me
+
+<p align="left">
+<a href="www.linkedin.com/in/kiran-kumar-0b2600392" target="blank">
+<img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
+</a>
+
+<a href="mailto:kirankumar636164@gmail.com">
+<img align="center" src="https://skillicons.dev/icons?i=gmail" height="40" />
+</a>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,postgresql,tailwind,git,github,vscode" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=kirankumar636164&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=kirankumar636164&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
